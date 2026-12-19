@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=360"><title>할 일 · To Do 시안</title><link rel="stylesheet" href="style.css">
+<style>
+.card{margin:0 22px 12px;padding:16px;display:flex;align-items:center;justify-content:space-between}
+.top{margin-bottom:24px}
+.t{font-size:16px;font-weight:700}
+.p{font-size:12px;color:#b9b6c4;margin-top:5px}
+.bd{font-size:12px;font-weight:800;border-radius:999px;padding:7px 12px;flex:none;letter-spacing:.2px}
+.red{background:#ef4444;color:#fff}
+.or{background:#f59e0b;color:#1b1300}
+</style></head><body>
+<div class="wave" style="top:380px"></div><div class="wave" style="top:440px"></div>
+<div class="top"><h1>임박한 할 일</h1><div class="sub">마감이 3일 안으로 남은 할 일</div></div>
+
+<a class="panel card" href="02.html"><div><div class="t">장보기 목록 정리</div><div class="p">마감 12월 19일 (토) 오후 6:00</div></div><span class="bd red">D-DAY</span></a>
+<a class="panel card" href="02.html"><div><div class="t">도서관 책 반납</div><div class="p">마감 12월 20일 (일) 오후 9:00</div></div><span class="bd or">D-1</span></a>
+<a class="panel card" href="02.html"><div><div class="t">세미나 발표 자료 만들기</div><div class="p">마감 12월 22일 (화) 오전 10:00</div></div><span class="bd or">D-3</span></a>
+
+<div class="tabs">
+  <a class="tab" href="01.html"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>입력</a>
+  <a class="tab" href="02.html"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>달력</a>
+  <a class="tab on" href="03.html"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></span>임박</a>
+</div>
+</body></html>
